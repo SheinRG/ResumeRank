@@ -49,7 +49,7 @@
     "@types/nodemailer": "^8.0.2",
     "dotenv": "^18.0.10",
     "node-forge": "1.5.0",
-    "prisma": "^7.10.1",
+    "prisma": "^8.0.1",
     "tsx": "^4.23.16",
     "typescript": "^7.1.2",
     "vitest": "^5.1.2"
